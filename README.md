@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Garrett
 
-<!--
-**GarrettDRussell/garrettdrussell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a senior technical writer with 12+ years of experience creating developer-focused documentation, API references, and technical guides for complex software and automation platforms. I specialize in building scalable documentation systems, collaborating with engineering teams, and producing clear, high-quality content that accelerates developer success.
 
-Here are some ideas to get you started:
+## What I Do
+- Developer documentation (APIs, SDKs, integrations)
+- Distributed systems & cloud concepts
+- Docs-as-code workflows (Markdown, Git, GitHub)
+- Hardware documentation (Automation, LIMS platforms, Cold Storage)
+- Information architecture & style guide development
+- AI-assisted content workflows
+- Diagramming, workflows, and technical illustrations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Work
+- Sample API documentation
+- Integration guide examples
+- Style guide excerpts
+- Diagram and workflow samples
+
+Thanks for visiting!
